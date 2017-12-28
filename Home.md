@@ -16,6 +16,7 @@ Welcome to the SpaceRetroWars wiki!
 
 # Grafik und Sounds
 [https://opengameart.org/](https://opengameart.org/)
+
 nach Ressourcen mit der folgenden Lizenz suchen: Copyright-Only Dedication (Public Domain) "CC0"
 This license is equivalent to the Public Domain. There are therefore no legal concerns with using it, and it is safe to use in any project
 
